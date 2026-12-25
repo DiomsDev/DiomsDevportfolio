@@ -26,7 +26,8 @@ if (window.Typed) {
       "d'applications web.",
       "front-end.",
       "back-end.",
-      "passionné par l'innovation."
+      "assisté par l'IA.",
+      "créatif."
     ],
     typeSpeed: 55,
     backSpeed: 28,
